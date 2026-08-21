@@ -1,6 +1,6 @@
 package com.wakaleo.gameoflife.webtests.pages;
 
-import net.thucydides.core.annotations.DefaultUrl;
+import net.thucydide      s.core.annotations.DefaultUrl;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
